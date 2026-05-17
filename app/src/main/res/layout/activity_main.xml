@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Quick Bill"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:layout_alignParentStart="true"
+                android:layout_centerVertical="true"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnClear"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Clear History"
+                android:textColor="@color/error"
+                android:layout_alignParentEnd="true"
+                app:icon="@android:drawable/ic_menu_revert"
+                app:iconTint="@color/error"/>
+        </RelativeLayout>
+
+        <!-- Quick Entry Card -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp"
+            app:cardBackgroundColor="@color/surface"
+            android:layout_marginBottom="24dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Select Item"
+                    android:textColor="@color/black"
+                    android:textStyle="bold"/>
+
+                <HorizontalScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:scrollbars="none"
+                    android:layout_marginTop="8dp">
+                    <RadioGroup
+                        android:id="@+id/itemGroup"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <RadioButton android:id="@+id/rbBag" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="👜 Bag" android:button="@null" android:padding="12dp" android:background="@drawable/selector_chip" android:textColor="@color/black" android:layout_marginEnd="8dp"/>
+                        <RadioButton android:id="@+id/rbKeychain" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🔑 Keychain" android:button="@null" android:padding="12dp" android:background="@drawable/selector_chip" android:textColor="@color/black" android:layout_marginEnd="8dp"/>
+                        <RadioButton android:id="@+id/rbPot" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🏺 Pot" android:button="@null" android:padding="12dp" android:background="@drawable/selector_chip" android:textColor="@color/black" android:layout_marginEnd="8dp"/>
+                        <RadioButton android:id="@+id/rbBottle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🍾 Bottle" android:button="@null" android:padding="12dp" android:background="@drawable/selector_chip" android:textColor="@color/black" android:layout_marginEnd="8dp"/>
+                        <RadioButton android:id="@+id/rbBooks" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="📚 Books" android:button="@null" android:padding="12dp" android:background="@drawable/selector_chip" android:textColor="@color/black" android:layout_marginEnd="8dp"/>
+                        <RadioButton android:id="@+id/rbPens" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🖋️ Pens" android:button="@null" android:padding="12dp" android:background="@drawable/selector_chip" android:textColor="@color/black" android:layout_marginEnd="8dp"/>
+                        <RadioButton android:id="@+id/rbSnacks" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🥨 Snacks" android:button="@null" android:padding="12dp" android:background="@drawable/selector_chip" android:textColor="@color/black" android:layout_marginEnd="8dp"/>
+                    </RadioGroup>
+                </HorizontalScrollView>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Select Color"
+                    android:textColor="@color/black"
+                    android:textStyle="bold"
+                    android:layout_marginTop="16dp"/>
+
+                <HorizontalScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:scrollbars="none"
+                    android:layout_marginTop="8dp">
+                    <RadioGroup
+                        android:id="@+id/colorGroup"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <RadioButton android:id="@+id/rbRed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Red" android:button="@null" android:padding="12dp" android:background="@drawable/selector_chip" android:textColor="@color/black" android:layout_marginEnd="8dp"/>
+                        <RadioButton android:id="@+id/rbBlue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Blue" android:button="@null" android:padding="12dp" android:background="@drawable/selector_chip" android:textColor="@color/black" android:layout_marginEnd="8dp"/>
+                        <RadioButton android:id="@+id/rbGreen" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Green" android:button="@null" android:padding="12dp" android:background="@drawable/selector_chip" android:textColor="@color/black" android:layout_marginEnd="8dp"/>
+                        <RadioButton android:id="@+id/rbPink" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Pink" android:button="@null" android:padding="12dp" android:background="@drawable/selector_chip" android:textColor="@color/black" android:layout_marginEnd="8dp"/>
+                        <RadioButton android:id="@+id/rbLavender" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Lavender" android:button="@null" android:padding="12dp" android:background="@drawable/selector_chip" android:textColor="@color/black" android:layout_marginEnd="8dp"/>
+                        <RadioButton android:id="@+id/rbPurple" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Purple" android:button="@null" android:padding="12dp" android:background="@drawable/selector_chip" android:textColor="@color/black" android:layout_marginEnd="8dp"/>
+                        <RadioButton android:id="@+id/rbBeige" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Beige" android:button="@null" android:padding="12dp" android:background="@drawable/selector_chip" android:textColor="@color/black" android:layout_marginEnd="8dp"/>
+                        <RadioButton android:id="@+id/rbNatural" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Natural" android:button="@null" android:padding="12dp" android:background="@drawable/selector_chip" android:textColor="@color/black" android:layout_marginEnd="8dp"/>
+                    </RadioGroup>
+                </HorizontalScrollView>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:hint="Price (₹)"
+                    app:hintTextColor="@color/primary"
+                    app:boxStrokeColor="@color/primary">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etPrice"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/black"
+                        android:inputType="numberDecimal"/>
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <Button
+                    android:id="@+id/btnSave"
+                    android:layout_width="match_parent"
+                    android:layout_height="54dp"
+                    android:text="SAVE SALE"
+                    android:textSize="16sp"
+                    android:backgroundTint="@color/primary"
+                    android:textColor="@color/white"
+                    android:layout_marginTop="16dp"
+                    app:cornerRadius="8dp"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnReset"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="54dp"
+                    android:text="RESET FORM"
+                    android:textColor="@color/primary"
+                    android:layout_marginTop="8dp"
+                    app:cornerRadius="8dp"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Best Sellers (Items)"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_marginBottom="12dp"/>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="@color/surface"
+            android:layout_marginBottom="24dp">
+            <com.github.mikephil.charting.charts.PieChart
+                android:id="@+id/pieChart"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="12dp"/>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Color Performance"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_marginBottom="12dp"/>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="@color/surface"
+            android:layout_marginBottom="24dp">
+            <com.github.mikephil.charting.charts.PieChart
+                android:id="@+id/pieChartColors"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="12dp"/>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Quantity Sold"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_marginBottom="12dp"/>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="@color/surface"
+            android:layout_marginBottom="24dp">
+            <com.github.mikephil.charting.charts.BarChart
+                android:id="@+id/barChartQuantity"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="12dp"/>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Income Trend"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_marginBottom="12dp"/>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="@color/surface"
+            android:layout_marginBottom="24dp">
+            <com.github.mikephil.charting.charts.LineChart
+                android:id="@+id/lineChartPrice"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="12dp"/>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:id="@+id/tvTotalIncome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total Weekly Income: ₹0"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:textColor="@color/income_green"
+            android:layout_marginBottom="32dp"/>
+
+    </LinearLayout>
+</ScrollView>

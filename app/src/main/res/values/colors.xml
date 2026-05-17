@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Brand Colors (Vibrant) -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF212121</color>
+    <color name="primary">#6200EE</color> <!-- Deep Purple -->
+    <color name="primary_container">#EADDFF</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="secondary">#03DAC6</color>
+    <color name="on_secondary">#000000</color>
+    <color name="error">#B00020</color>
+
+    <!-- UI Backgrounds (Unified names to fix build error) -->
+    <color name="background">#F5F5F5</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="background_dark">#121212</color>
+    <color name="surface_dark">#1E1E1E</color>
+
+    <!-- Selection & Chart Logic Colors -->
+    <color name="craft_red">#EF5350</color>
+    <color name="craft_blue">#42A5F5</color>
+    <color name="craft_green">#66BB6A</color>
+    <color name="craft_pink">#F48FB1</color>
+    <color name="craft_lavender">#CE93D8</color>
+    <color name="craft_purple">#9C27B0</color>
+    <color name="craft_beige">#D7CCC8</color>
+    <color name="craft_natural">#A1887F</color>
+
+    <!-- Analytics Colors -->
+    <color name="income_green">#2E7D32</color>
+    <color name="income_bg">#E8F5E9</color>
+
+    <!-- Compatibility Aliases -->
+    <color name="primaryColor">#6200EE</color>
+    <color name="backgroundColor">#F5F5F5</color>
+    <color name="surfaceColor">#FFFFFF</color>
+    <color name="errorColor">#B00020</color>
+</resources>
